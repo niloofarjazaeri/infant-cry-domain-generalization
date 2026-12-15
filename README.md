@@ -40,21 +40,24 @@ IEEE Engineering in Medicine and Biology Conference
 
 ## Framework Overview
 
-```mermaid
-flowchart TD
-    A[Infant Cry Audio] --> B[Acoustic Feature Extraction]
-    B --> C[MFCC]
-    B --> D[STFT]
-    B --> E[F0]
-    C --> F[Multi-branch CNN]
-    D --> F
-    E --> F
-    F --> G[Legendre Memory Unit]
-    G --> H[Domain-specific Predictions]
-    H --> I[Calibrated Posterior Ensemble]
-    I --> J[Entropy-gated Fusion]
-    J --> K[Final Prediction]
-```
+
+## Proposed Architecture
+
+<p align="center">
+  <img src="assets/architecture.png"
+       alt="LMU-based infant cry classification framework"
+       width="900">
+</p>
+
+<p align="center">
+  <em>Figure 1. Overview of the proposed multi-branch
+  acoustic representation learning, LMU-based sequential
+  modelling, and calibrated posterior ensemble framework.</em>
+</p>
+
+For the complete architectural formulation and training
+methodology, see our [research paper](https://arxiv.org/abs/2603.02245).
+
 
 ## Research Areas
 
