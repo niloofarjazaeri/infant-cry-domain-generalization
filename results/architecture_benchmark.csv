@@ -1,0 +1,9 @@
+model,dataset,dataset_size,macro_f1,source
+CNN,Baby2020,2190,0.7,Table VI
+CNN + LSTM,Baby2020,2190,0.74,Table VI
+CNN + GRU,Baby2020,2190,0.71,Table VI
+CNN + Transformer,Baby2020,2190,0.67,Table VI
+CNN + LMU (ours),Baby2020,2190,0.76,Table VI
+AlgNet + efficient graph structure,Baby_Crying,918,0.93,Table VI; external reference 14
+CRNN + efficient graph structure,Baby_Crying,918,0.91,Table VI; external reference 14
+CNN-LMU (ours),Baby_Crying,371,0.85,Table VI

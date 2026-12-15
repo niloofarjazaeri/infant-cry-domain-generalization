@@ -1,0 +1,12 @@
+dataset,features,macro_f1,source
+Baby_Crying,MFCC + F0 + STFT,0.795,Table IV
+Baby_Crying,F0 only,0.46,Table IV
+Baby_Crying,MFCC only,0.8,Table IV
+Baby_Crying,STFT only,0.82,Table IV
+Baby_Crying,F0 + MFCC,0.78,Table IV
+Baby_Crying,F0 + STFT,0.8,Table IV
+Baby_Crying,MFCC + STFT,0.85,Table IV
+Baby2020,F0 only,0.54,Table V
+Baby2020,STFT only,0.6,Table V
+Baby2020,MFCC only,0.58,Table V
+Baby2020,F0 + STFT + MFCC,0.76,Table V

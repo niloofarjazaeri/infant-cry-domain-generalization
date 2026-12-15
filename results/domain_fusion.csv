@@ -1,0 +1,7 @@
+method,baby2020_mean,baby2020_sd,baby_crying_mean,baby_crying_sd,average_mean,average_sd,source
+Baby_Crying only,0.27,0.02,0.78,0.03,0.53,0.03,Table III
+Baby2020 only,0.76,0.03,0.26,0.03,0.51,0.03,Table III
+Majority vote (agreement),,,,,,,Table III
+Uncalibrated soft averaging,0.61,0.04,0.6,0.03,0.61,0.04,Table III
+Joint training,0.58,0.05,0.55,0.04,0.57,0.05,Table III
+Calibrated fusion (ours),0.62,0.04,0.65,0.03,0.64,0.04,Table III

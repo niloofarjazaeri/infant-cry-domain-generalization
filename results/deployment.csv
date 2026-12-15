@@ -1,0 +1,3 @@
+stage,model_size_mb_approx,latency_seconds_per_10s_clip_approx,environment,source
+Cry detection,300,3,AWS CPU server,"Section IV, page 7"
+Cry classification,5,3,AWS CPU server,"Section IV, page 7"
