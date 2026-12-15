@@ -1,0 +1,48 @@
+
+cff-version: 1.2.0
+message: "If you use this repository in your research, please cite the associated publication."
+
+title: "Cross-Domain Infant Cry Classification"
+
+type: software
+
+authors:
+  - family-names: Jazaeri
+    given-names: Niloofar
+
+repository-code: "https://github.com/niloofarjazaeri/infant-cry-domain-generalization"
+
+abstract: >
+  Research materials for cross-domain infant cry
+  classification using multi-branch acoustic representation
+  learning, Legendre Memory Units, and entropy-gated
+  calibrated posterior ensemble fusion.
+
+keywords:
+  - healthcare AI
+  - biomedical audio
+  - infant cry classification
+  - legendre memory unit
+  - sequential learning
+  - domain generalization
+  - domain adaptation
+  - posterior ensemble fusion
+  - model calibration
+  - acoustic signal processing
+
+preferred-citation:
+  type: article
+  title: "LMU-Based Sequential Learning and Posterior Ensemble Fusion for Cross-Domain Infant Cry Classification"
+  authors:
+    - family-names: Jazaeri
+      given-names: Niloofar
+    - family-names: Dajani
+      given-names: Hilmi R.
+    - family-names: Janeczek
+      given-names: Marco
+    - family-names: Bouchard
+      given-names: Martin
+  year: 2026
+  journal: "arXiv preprint arXiv:2603.02245"
+  doi: "10.48550/arXiv.2603.02245"
+  url: "https://arxiv.org/abs/2603.02245"
