@@ -103,6 +103,35 @@ generalization across populations and recording conditions.
 - Uncertainty-aware health sensing
 - Efficient on-device machine learning
 
+
+## Research Documentation
+
+| Document | Description |
+|---|---|
+| [Research Paper](https://arxiv.org/abs/2603.02245) | Scientific methodology and experimental results |
+| [Dataset Card](docs/dataset_card.md) | Data provenance, domain shift, and responsible usage |
+| [Scientific Limitations](docs/limitations.md) | Generalization challenges and research limitations |
+| [Citation](CITATION.cff) | Standardized publication citation |
+
+## Reproducibility Statement
+
+This repository accompanies our research on
+cross-domain infant cry classification.
+
+Research implementations and reproducibility
+materials are being organized for public release,
+subject to collaboration agreements and
+data-sharing permissions.
+
+## Responsible AI Statement
+
+This project investigates uncertainty-aware and
+generalizable machine learning for biomedical audio.
+
+It is intended for research purposes and is not
+a clinically validated diagnostic system.
+
+
 ## Citation
 
 Please cite the associated research paper:
